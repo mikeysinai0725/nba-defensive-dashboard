@@ -1,0 +1,21 @@
+GRID_TYPE,GAME_ID,GAME_EVENT_ID,PLAYER_ID,PLAYER_NAME,TEAM_ID,TEAM_NAME,PERIOD,MINUTES_REMAINING,SECONDS_REMAINING,EVENT_TYPE,ACTION_TYPE,SHOT_TYPE,SHOT_ZONE_BASIC,SHOT_ZONE_AREA,SHOT_ZONE_RANGE,SHOT_DISTANCE,LOC_X,LOC_Y,SHOT_ATTEMPTED_FLAG,SHOT_MADE_FLAG,GAME_DATE,HTM,VTM
+Shot Chart Detail,0022400538,603,201988,Patty Mills,1610612746,LA Clippers,4,2,40,Made Shot,Pullup Jump shot,3PT Field Goal,Above the Break 3,Left Side Center(LC),24+ ft.,28,-183,222,1,1,20250316,LAC,CHA
+Shot Chart Detail,0022400715,576,201988,Patty Mills,1610612746,LA Clippers,4,5,47,Missed Shot,Jump Shot,3PT Field Goal,Above the Break 3,Left Side Center(LC),24+ ft.,25,-137,216,1,0,20250204,LAC,LAL
+Shot Chart Detail,0022400715,614,201988,Patty Mills,1610612746,LA Clippers,4,3,17,Missed Shot,Jump Shot,3PT Field Goal,Above the Break 3,Right Side Center(RC),24+ ft.,25,135,222,1,0,20250204,LAC,LAL
+Shot Chart Detail,0022400715,632,201988,Patty Mills,1610612746,LA Clippers,4,1,51,Missed Shot,Jump Shot,3PT Field Goal,Above the Break 3,Right Side Center(RC),24+ ft.,26,197,178,1,0,20250204,LAC,LAL
+Shot Chart Detail,0022400813,627,201988,Patty Mills,1610612746,LA Clippers,4,4,38,Made Shot,Jump Shot,3PT Field Goal,Left Corner 3,Left Side(L),24+ ft.,22,-227,9,1,1,20250223,IND,LAC
+Shot Chart Detail,0022400813,683,201988,Patty Mills,1610612746,LA Clippers,4,0,50,Missed Shot,Jump Shot,3PT Field Goal,Above the Break 3,Center(C),24+ ft.,26,44,260,1,0,20250223,IND,LAC
+Shot Chart Detail,0022400821,126,201988,Patty Mills,1610612746,LA Clippers,1,2,18,Missed Shot,Jump Shot,3PT Field Goal,Above the Break 3,Left Side Center(LC),24+ ft.,26,-159,218,1,0,20250224,DET,LAC
+Shot Chart Detail,0022400821,155,201988,Patty Mills,1610612746,LA Clippers,2,11,28,Made Shot,Pullup Jump shot,3PT Field Goal,Above the Break 3,Center(C),24+ ft.,25,-27,258,1,1,20250224,DET,LAC
+Shot Chart Detail,0022400821,163,201988,Patty Mills,1610612746,LA Clippers,2,10,54,Made Shot,Jump Shot,3PT Field Goal,Above the Break 3,Center(C),24+ ft.,26,-33,264,1,1,20250224,DET,LAC
+Shot Chart Detail,0022400821,531,201988,Patty Mills,1610612746,LA Clippers,3,0,50,Missed Shot,Pullup Jump shot,3PT Field Goal,Above the Break 3,Right Side Center(RC),24+ ft.,30,142,271,1,0,20250224,DET,LAC
+Shot Chart Detail,0022401068,620,201988,Patty Mills,1610612746,LA Clippers,4,3,29,Missed Shot,Pullup Jump shot,3PT Field Goal,Above the Break 3,Center(C),24+ ft.,25,-55,250,1,0,20250328,BKN,LAC
+Shot Chart Detail,0022401068,639,201988,Patty Mills,1610612746,LA Clippers,4,2,1,Made Shot,Jump Shot,3PT Field Goal,Left Corner 3,Left Side(L),24+ ft.,22,-223,31,1,1,20250328,BKN,LAC
+Shot Chart Detail,0022401068,645,201988,Patty Mills,1610612746,LA Clippers,4,1,42,Made Shot,Jump Shot,3PT Field Goal,Above the Break 3,Center(C),24+ ft.,25,1,253,1,1,20250328,BKN,LAC
+Shot Chart Detail,0022401068,651,201988,Patty Mills,1610612746,LA Clippers,4,1,13,Made Shot,Step Back Jump shot,3PT Field Goal,Above the Break 3,Right Side Center(RC),24+ ft.,25,103,232,1,1,20250328,BKN,LAC
+Shot Chart Detail,0022401127,524,201988,Patty Mills,1610612746,LA Clippers,4,7,34,Made Shot,Jump Shot,3PT Field Goal,Above the Break 3,Right Side Center(RC),24+ ft.,25,189,177,1,1,20250404,LAC,DAL
+Shot Chart Detail,0022401127,557,201988,Patty Mills,1610612746,LA Clippers,4,5,4,Missed Shot,Jump Shot,3PT Field Goal,Above the Break 3,Left Side Center(LC),24+ ft.,23,-157,180,1,0,20250404,LAC,DAL
+Shot Chart Detail,0022401132,590,201988,Patty Mills,1610612746,LA Clippers,4,6,29,Missed Shot,Jump Shot,3PT Field Goal,Above the Break 3,Left Side Center(LC),24+ ft.,26,-115,234,1,0,20250405,LAC,DAL
+Shot Chart Detail,0022401132,604,201988,Patty Mills,1610612746,LA Clippers,4,4,51,Made Shot,Pullup Jump shot,2PT Field Goal,Mid-Range,Right Side Center(RC),16-24 ft.,17,83,151,1,1,20250405,LAC,DAL
+Shot Chart Detail,0022401132,614,201988,Patty Mills,1610612746,LA Clippers,4,4,24,Made Shot,Jump Shot,3PT Field Goal,Above the Break 3,Center(C),24+ ft.,27,33,268,1,1,20250405,LAC,DAL
+Shot Chart Detail,0022401132,648,201988,Patty Mills,1610612746,LA Clippers,4,1,52,Missed Shot,Driving Reverse Layup Shot,2PT Field Goal,Restricted Area,Center(C),Less Than 8 ft.,3,22,30,1,0,20250405,LAC,DAL
