@@ -1,0 +1,7 @@
+nba_api
+pandas
+matplotlib
+seaborn
+streamlit
+anthropic
+python-dotenv
